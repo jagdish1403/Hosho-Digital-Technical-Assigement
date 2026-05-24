@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hosho Digital - Unified CRM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape circle-1"></div>
+        <div class="shape circle-2"></div>
+    </div>
+
+    <div class="dashboard-container glass-panel">
+        <nav class="sidebar">
+            <h2>HOSHO CRM</h2>
+            <div class="role-selector">
+                <label for="userRole">View as:</label>
+                <select id="userRole">
+                    <option value="sales-rep">Sales Representative</option>
+                    <option value="sales-manager">Sales Manager</option>
+                    <option value="account-manager">Account Manager</option>
+                    <option value="marketing">Marketing Team</option>
+                    <option value="product">Product Manager</option>
+                    <option value="executive">Executive Leadership</option>
+                </select>
+            </div>
+            <ul>
+                <li><a href="#" class="active">Dashboard</a></li>
+                <li><a href="#">Settings</a></li>
+            </ul>
+        </nav>
+        
+        <main class="content">
+            
+            <section id="view-sales-rep" class="role-view active-view">
+                <header>
+                    <h1>Sales Representative Space</h1>
+                    <p>Manage contacts, log activities, and track deals.</p>
+                </header>
+                <div class="widgets-grid">
+                    <div class="widget glass-panel form-widget">
+                        <h3>Log Activity / Deal</h3>
+                        <input type="text" placeholder="Client Name">
+                        <input type="number" placeholder="Deal Value ($)">
+                        <button class="btn">Save Deal</button>
+                    </div>
+                    <div class="widget glass-panel">
+                        <h3>My Performance</h3>
+                        <p>Target: $100,000</p>
+                        <progress value="45" max="100"></progress>
+                        <p>45% Achieved</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="view-sales-manager" class="role-view">
+                <header>
+                    <h1>Manager Command Center</h1>
+                    <p>Assign leads, approve discounts, and view team performance.</p>
+                </header>
+                <div class="widgets-grid">
+                    <div class="widget glass-panel">
+                        <h3>Pending Approvals</h3>
+                        <ul class="clean-list">
+                            <li>Acme Corp - 15% Discount <button class="btn-small">Approve</button></li>
+                            <li>Stark Ind - 20% Discount <button class="btn-small">Approve</button></li>
+                        </ul>
+                    </div>
+                    <div class="widget glass-panel">
+                        <h3>Assign Lead</h3>
+                        <input type="text" placeholder="New Lead Name">
+                        <select>
+                            <option>Assign to Rahul</option>
+                            <option>Assign to Priya</option>
+                        </select>
+                        <button class="btn">Assign Territory</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="view-account-manager" class="role-view">
+                <header>
+                    <h1>Account Management</h1>
+                    <p>Track history, satisfaction, and set renewals.</p>
+                </header>
+                <div class="widgets-grid">
+                    <div class="widget glass-panel form-widget">
+                        <h3>Set Renewal Reminder</h3>
+                        <input type="text" placeholder="Client Name">
+                        <input type="date">
+                        <button class="btn">Set Automated Reminder</button>
+                    </div>
+                </div>
+            </section>
+
+             <section id="view-analytics-heavy" class="role-view">
+                <header>
+                    <h1 id="dynamic-role-title">Analytics Dashboard</h1>
+                    <p>Advanced metrics and insights.</p>
+                </header>
+                <div class="widgets-grid">
+                    <div class="widget glass-panel" style="grid-column: span 2;">
+                        <h3> Advanced Analytics available in Power BI</h3>
+                        <p>For deep dives into Campaign ROI, Product Feature Requests, and Executive Win/Loss ratios, please refer to the attached <strong>Hosho_Analytics.pbix</strong> file. Power BI provides superior data modeling for these strategic user stories.</p>
+                        <button class="btn" style="width: auto;">Download Dataset for Power BI</button>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
